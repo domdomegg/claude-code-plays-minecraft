@@ -2,8 +2,9 @@
 # user-private skills, scratch notes. All regenerated as needed.
 .runtime/
 
-# Local Claude Code config that may differ per machine
+# Local Claude Code config / runtime state
 .claude/settings.local.json
+.claude/scheduled_tasks.lock
 
 # OS / editor noise
 .DS_Store
