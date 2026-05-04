@@ -1,0 +1,10 @@
+{
+  "name": "claude-code-plays-minecraft",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Harness that lets Claude Code drive a mineflayer bot inside a Minecraft world.",
+  "license": "MIT",
+  "workspaces": [
+    "cli"
+  ]
+}

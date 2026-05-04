@@ -1,0 +1,13 @@
+{
+  "name": "mc-bot",
+  "version": "0.1.0",
+  "type": "commonjs",
+  "bin": {
+    "mc-bot": "./bin/mc-bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.37.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "vec3": "^0.1.10"
+  }
+}

@@ -1,0 +1,12 @@
+# Per-machine runtime state — server jar/world, bot daemon registry/logs,
+# user-private skills, scratch notes. All regenerated as needed.
+.runtime/
+
+# Local Claude Code config that may differ per machine
+.claude/settings.local.json
+
+# OS / editor noise
+.DS_Store
+*.swp
+*.tmp
+node_modules/
